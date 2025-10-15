@@ -12,6 +12,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.XuanTruong_KTGK">
         <activity
+            android:name=".activity_add_task_xml"
+            android:exported="false" />
+        <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
